@@ -1,5 +1,4 @@
 <h1>Initial start:</h1>
-<br>
 step 1:
 <br>
 <img width="1919" height="207" alt="image" src="https://github.com/user-attachments/assets/0f958201-0291-4071-a2dc-1b7a7841617b" />
