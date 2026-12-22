@@ -1,4 +1,10 @@
-Installation can take a look on the word document namely, **Prerequisite.docx** located on the same path
+For download can take a look on:
+**https://www.jetbrains.com/idea/download/**
+step 1:
+<img width="1196" height="179" alt="image" src="https://github.com/user-attachments/assets/48967ffa-5237-42d9-9667-c8ffb67ef7ac" />
+
+step 2:
+<img width="2861" height="3669" alt="image" src="https://github.com/user-attachments/assets/15733fb7-b868-4a3a-a5c8-5f49bfea115a" />
 
 sample json value:
 ```json
