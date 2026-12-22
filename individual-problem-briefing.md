@@ -54,14 +54,6 @@ Output:
 | 4 | `nums = [1, 5, 8, 10], target = 13` | `[1, 2]` | 1 |
 | 5 | `nums = [0, 4, 3, 0], target = 0` | `[0, 3]` | 1 |
 
-**Student's Answer:**
-
-```java
-// Write your solution here
-```
-
----
-
 # Question 2 – Reverse String
 
 **Difficulty:** Easy  
@@ -106,14 +98,6 @@ Output:
 | 4 | `"12345"` | `"54321"` | 1 |
 | 5 | `" "` (one space) | `" "` (one space) | 1 |
 
-**Student's Answer:**
-
-```java
-// Write your solution here
-```
-
----
-
 # Question 3 – Contains Duplicate
 
 **Difficulty:** Easy  
@@ -157,14 +141,6 @@ false
 | 3 | `[1, 1, 1, 1]` | `true` | 1 |
 | 4 | `[5]` | `false` | 1 |
 | 5 | `[0, 0]` | `true` | 1 |
-
-**Student's Answer:**
-
-```java
-// Write your solution here
-```
-
----
 
 # Question 4 – Fizz Buzz
 
@@ -216,14 +192,6 @@ Output:
 | 3 | `n = 15` | Standard FizzBuzz sequence from 1 to 15 | 1 |
 | 4 | `n = 1` | `["1"]` | 1 |
 | 5 | `n = 30` | Standard FizzBuzz sequence from 1 to 30 | 1 |
-
-**Student's Answer:**
-
-```java
-// Write your solution here
-```
-
----
 
 # Assessment Summary
 
