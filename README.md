@@ -2,8 +2,8 @@
 <br>
 **https://www.jetbrains.com/idea/download/**
 <br/>
-<a href="https://github.com/ForwardToSky/code-everyday/blob/main/init-start.md">Initial Start</a>
+<a href="https://github.com/ForwardToSky/code-everyday/blob/main/init-start.md">Initial Start(Student)</a> 
 <br/>
-<a href="">Problem Briefing</a>
+<a href="">Problem Briefing(Student- The problem statement)</a>
 <br/>
-<a href="">Marking instruction</a>
+<a href="">Marking instruction(For Miss Kher Nee)</a>
