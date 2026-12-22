@@ -5,7 +5,7 @@ step 1:
 <img width="1196" height="179" alt="image" src="https://github.com/user-attachments/assets/48967ffa-5237-42d9-9667-c8ffb67ef7ac" />
 
 step 2:
-<img alt="image" height="500" src="https://github.com/user-attachments/assets/15733fb7-b868-4a3a-a5c8-5f49bfea115a" />
+<img width="1147" height="852" alt="image" src="https://github.com/user-attachments/assets/b49b9810-6096-4697-abd8-4ebe03babd5c" />
 
 sample json value:
 ```json
