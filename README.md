@@ -4,6 +4,8 @@
 <br/>
 <a href="https://github.com/ForwardToSky/code-everyday/blob/main/init-start.md">Initial Start(Student)</a> 
 <br/>
-<a href="">Problem Briefing(Student- The problem statement)</a>
+<a href="">Individual Problem Briefing(Student- The problem statement)</a>
+<br/>
+<a href="">Group Problem Briefing(Student- The problem statement)</a>
 <br/>
 <a href="">Marking instruction(For Miss Kher Nee only)</a>
