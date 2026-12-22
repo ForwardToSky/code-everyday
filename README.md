@@ -2,10 +2,10 @@
 <br>
 **https://www.jetbrains.com/idea/download/**
 <br/>
-<a href="https://github.com/ForwardToSky/code-everyday/blob/main/init-start.md">Initial Start(Student)</a> 
-<br/>
-<a href="https://github.com/ForwardToSky/code-everyday/blob/main/individual-problem-briefing.md">Individual Problem Briefing(Student- The problem statement)</a>
-<br/>
-<a href="https://github.com/ForwardToSky/code-everyday/blob/main/group-problem-briefing.md">Group Problem Briefing(Student- The problem statement)</a>
-<br/>
-<a href="https://github.com/ForwardToSky/code-everyday/blob/main/marking-instruction.md">Marking instruction(For Miss Kher Nee only)</a>
+<ul>
+  <li><a href="https://github.com/ForwardToSky/code-everyday/blob/main/init-start.md">Initial Start(Student)</a></li>
+  <li><a href="https://github.com/ForwardToSky/code-everyday/blob/main/individual-problem-briefing.md">Individual Problem Briefing(Student- The problem statement)</a></li>
+  <li><a href="https://github.com/ForwardToSky/code-everyday/blob/main/group-problem-briefing.md">Group Problem Briefing(Student- The problem statement)</a></li>
+  <li><a href="https://github.com/ForwardToSky/code-everyday/blob/main/marking-instruction.md">Marking instruction(For Miss Kher Nee only)</a></li>
+</ul>
+ 
